@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"  android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+
+
+    <Button
+        android:id="@+id/btnid1"
+        android:backgroundTint="@color/teal_200"
+        android:text="Button 1"
+        android:layout_marginTop="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnid2"
+        android:backgroundTint="#FFEB3B"
+        android:text="Button 2"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnid3"
+        android:backgroundTint="#F9091D"
+        android:text="Button 3"
+        android:layout_marginBottom="10dp"
+        android:layout_gravity="top|right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/txtviewid1"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#FFE031"
+        android:layout_marginTop="5dp"
+        android:text="LinearLayout"
+        android:textColor="#F70A06"
+        android:textSize="20sp"
+        android:layout_gravity="bottom"
+        android:gravity="center" />
+
+</LinearLayout>
